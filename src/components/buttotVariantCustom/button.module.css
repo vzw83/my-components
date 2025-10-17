@@ -1,0 +1,25 @@
+.button {
+    all: unset;
+    cursor: pointer;
+    box-sizing: border-box;
+    color: #FFFFFF;
+    font-family: inherit;
+    padding: 5px;
+    min-width: 100px;
+    border-radius: 2px;
+    text-align: center;
+}
+
+.primary {
+    background-color: #397DF6;
+}
+
+.secondary {
+    background-color: #333333;
+}
+
+.outlined {
+    color: #397DF6;
+    border: 1px solid #397DF6;
+    background-color: transparent;
+}
